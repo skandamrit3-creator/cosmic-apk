@@ -47,7 +47,7 @@ def frontend_index():
     smart_chat_script = '<script src="/js/cosmic-smart-chat.js?v=1" defer></script>'
     if "cosmic-smart-chat.js" not in html:
         html = html.replace("</body>", smart_chat_script + "</body>", 1)
-    myraa_script = '<script src="/js/myraa-integration.js?v=1" defer></script>'
+    myraa_script = '<script src="/js/myraa-integration.js?v=2" defer></script>'
     if "myraa-integration.js" not in html:
         html = html.replace("</body>", myraa_script + "</body>", 1)
     response = Response(html, mimetype="text/html")
