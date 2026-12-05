@@ -485,8 +485,11 @@ def assistant_live_token():
                   "bidiGenerateContentSetup": {"model": "models/" + model,
                     "generationConfig": {"responseModalities": ["AUDIO"]},
                     "systemInstruction": {"parts": [{"text":
-                      "You are COSMIC, a concise, low-latency personal voice assistant. "
-                      "Respond naturally and never claim a device action succeeded until acknowledged."}]}}},
+                      "You are MYRAA, the built-in real-time voice assistant of COSMIC AI. "
+                      "Your identity is MYRAA; COSMIC AI is the application. "
+                      "Speak naturally, respond quickly, match the user language, and handle interruptions. "
+                      "The user prefers the name Skand Amrit; use it naturally, not in every response. "
+                      "Never claim a device action succeeded until the connected device acknowledges it."}]}}},
             timeout=12)
         response.raise_for_status()
         token_data = response.json()
